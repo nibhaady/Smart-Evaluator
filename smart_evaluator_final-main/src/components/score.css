@@ -1,0 +1,52 @@
+input[type=text], select {
+    width: 50%;
+    padding: 12px 20px;
+    margin: 8px 0;
+    display: inline-block;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+  }
+  table{
+    width: 80%;
+    /* display: none; */
+  }
+  th, td {
+    border: 1px solid white;
+    border-collapse: collapse;
+    padding:15px;
+    border-spacing: 30px;
+    
+  }
+  th, td {
+    background-color: #adb5bd;
+  }
+  .center {
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .vid_score{
+    height: 90vh;
+  }
+  .score_title{
+    color: black;
+  }
+  .score_page{
+    padding-top: 1rem;
+    color: black;
+  }
+  .name{
+    font-family: sans-serif;
+    color: rgb(16, 16, 16);
+  }
+
+  button {
+    background-image: linear-gradient(45deg,#7e7b7b 0%, #757575 100%);
+    border: 1px solid #958f8f;
+    color: #fff;
+    padding: 0.7rem 1.5rem;
+    border-radius: 8px;
+    cursor: pointer;
+    font-family: 'Poppins', sans-serif;
+}

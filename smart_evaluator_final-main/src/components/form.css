@@ -1,0 +1,47 @@
+.textarea {
+  
+    background-color: rgb(249, 239, 239);
+    width: 50%;
+    border: 10px solid rgb(128, 126, 126);
+    padding: 50px;
+    margin: 20px;
+    text-indent: 50px;
+    text-align: justify;
+    letter-spacing: 3px;
+    font-family: "Lucida Console", "Courier New", monospace;
+    box-shadow: 5rem;
+  }
+
+.send{
+    
+  margin-left: 20px;
+  cursor: pointer;
+  
+}
+
+.upload-box{
+font-size:16px;
+background:white;
+border-radius:50px;
+box-shadow:5px 5px 10px black;
+width:250px;
+outline:none;
+
+
+}
+::-webkit-file-upload-button{
+color:rgb(15, 15, 15);
+background: #797b7a;
+padding:20px;
+border:none;
+border-radius: 50px;
+box-shadow: 1px 0 1px 1px #6b4559;
+outline:none;
+}
+
+
+@media screen and (max-width:940px){
+  .textarea{
+    width: 80%;
+  }
+}

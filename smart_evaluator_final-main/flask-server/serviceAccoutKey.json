@@ -1,0 +1,12 @@
+{
+  "type": "service_account",
+  "project_id": "subjective-answer-evalua-89860",
+  "private_key_id": "8d7c08133e0ff231ef26be33a71f2689921580ad",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvgIBADANBgkqhkiG9w0BAQEFAASCBKgwggSkAgEAAoIBAQDufypfOLUbBTCP\nbsuFfZUZfEQTUOzZjtodIZ1pdikpcn50Q4A+nYPf1xzG7j4SjPaCejOoJBTG32zB\n+EjHLNlCy3adKnLY+fx178+L+I81/bDGItmKYny7T5+4uC886d4M687cEEWTjPIZ\n9HQn+G1Zc7HtCvytIH0T5pkdor0OGS2AQIsd45hTQMw80LNUUAv0ZsAn7zWd5GUQ\n3Cm56JraCxO0LdzjcMOY74/siNFD+OiWIFyFvrSBrIvZU7xcK4s/X5+dUtrB3v+q\nhd9JhGdz46Fe/PWeX8VfeM2fsc7mZ2k3+WhxgomlbCQIrHR23chyBSG+1bmyupey\nauw+GJMjAgMBAAECggEAXvlA9F5usG3mopeqcGRMJbP4oACP8SsT7JngR4kIZzry\n5HWk8kpjo5XUHdvt2BFOcTMcsw57P57lfnDS+o3/jrvbZkbrKUCTqptu+Pxoe0Wl\nSaHDI3qI1UamAjdGiGlRRa/51mSccF+mYXOZdflWAlMyPYUsjfzsEiq4Orb9tkjH\nqZmQM/mTc6BvMp4nvpiM4gArZzxxFlSO88lYP1BA4u0KFH7gGaqtLrLllL0j0W9B\nU51kmsSAa8jWpBPwAQ/Ll3u9ixfH/eJsB2+D2UtExd+SxuegaNHyPCOW9Zjvloyz\ngjLvrCYEYTUbx/KvbgAIuv0uGsvFuqxBnPakFJ6DAQKBgQD5aX806YkW4Sm29CYl\nvBFUguqpZc39d9QpOBA2XfIpFuF3zWFtl7s6TPu3VHCarh5O3+EogvLalgWwOctp\nQQ9xcWg3d77FVE8fGBIxnWGpxKUUNp0WWlWJPDv7XwBm+8U1WzhekUuiuBxMqfSn\nDcNG1aamG6ZDfJSpsKo1lh+C4wKBgQD0y9wjKXy0wWiHzjb6T/LMcvwp1Uxla5go\nJYpx0A8pW+ltbiLjE/c62VdeBaz5Sr6J6Rw4srkQmBW3k0PvKQBkrOB2f89XEwTr\n1ZwoebSfV+ZmVAp/749QxnvTH7cuhKyUg15R+3eoNvbXu30XOkykxsjr5NlpFRxp\neQyvZ5RiwQKBgQDRNntsKRHDzXAudbKiKJXo7EBnhGw8WA3x3YNL95YwfW74DaHS\nSlrVVso3SG+EcNYfl5DJaL7KONngrzo/ukF4CYdAMAQohsYv8QMh90B7JebLg9xV\nacUibxJpk5FE0aDlVvV77ikh/4pNjKsajmLlwkYeREc9iP0zMmw0sw8PvQKBgQDU\nxyIIujX4U6jNapRlDPsJdOT0Y7+s5FH0i3UEKooTNB35DWNrp94cm/AR/LL2WV63\nNxVdvxOXdepij7Hb/vKlj5LnzX5mvFRpvVmn4On8GwZcaa5at9sFphDZWVb7Kz1r\nNajVb9P5NhVnPUOk3friuxrH2DqV2VDB6QL6r/jNwQKBgGiLLQJaMiBjM6esHmzO\nMRu9fvm3I4azuJmdu3/BWbMqraQoiL9G98QzOHrEtz7YBZIVZX7Lj+UM+Q8a/3S3\nYWloDKj7xUNUMEoEXhFDxI99GljtOmCmGJIJSW1U624B+XySMrnY4WBk90kz7BrV\n8B9NFiKKYqFKwf7099O/1Qmh\n-----END PRIVATE KEY-----\n",
+  "client_email": "firebase-adminsdk-31aj7@subjective-answer-evalua-89860.iam.gserviceaccount.com",
+  "client_id": "117288390174353468847",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/firebase-adminsdk-31aj7%40subjective-answer-evalua-89860.iam.gserviceaccount.com"
+}

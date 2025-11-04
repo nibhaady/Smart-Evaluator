@@ -1,0 +1,12 @@
+{
+  "type": "service_account",
+  "project_id": "regal-airway-382606",
+  "private_key_id": "132b469816860a0d49dbe9bf3ec9cfe63afe0415",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvgIBADANBgkqhkiG9w0BAQEFAASCBKgwggSkAgEAAoIBAQDy5hGVm1/XO6gc\nEUaEYZFA3Je0/Qr3YAQKtpeEz/d9DT1G8KBjHdXGxokFQ+ocR/5A+Gogg6T+UEmb\ncqEA1VkFUbua+cjPIoztEXTUZ/VtoT/98IQFBwlqVuZ5zIklxRju5JcHiWy1PUAr\nFQ7sngZz9P8tWGrPyP1yfXQLCDr3ACEUDjfoPYbsQcPcaTEIXWetj3z/7kzxcl1k\ncYWTXUQ3qRjgjD8vMStm2jwGACIkpxEGGY5qZlLpJiQDi7pI2lfUNE30/z2PW3uW\nnrMN6ZCxBz+da0KsCC+Ysz+2FfbZH17M5TW1b0MrLeprs3nLizME/ltA/j/716kB\nuI/Mw+djAgMBAAECggEAeNyl701quQxEMAMglYp+3klla3dl14V9PV9xsXJR8XV/\nAieFhww3bTsovuf2O7BPAUEafadDmA+XMLQvDN0b+JucwBZ+JyNIAEZpXa+E3dIY\np2DgMCg6NSGceQqfS53xNB2mUOe+ocgif81wqahQCa7kskmGjHG0Ox3Veg/UV0ZP\nACLYdaqQC25Nbb6Hmc8rK+SN9RDQLqFsp+9K3l0gzPus3jSeRVhIj82qM4I8qcec\neoFySO9aNtJi+8GW7eLO+0RSGyY09Cxk+6Nrl08shnxl7iCe/L4dIUQ5Hubdif2G\n8j6KaEULqi0B8ylzf3iXDvIOikf2s5IGryNl5UUp0QKBgQD8zbo/+zv97tVrAZNa\nFetqXgbvogs/ZvwLUjnsiHPbow+qr9bW8b9PYfSksgee1Mq/70Gs4OxdhX+rgyBd\nlzHksLPwJyBBU33t0q//uUGDVsAgPSRhdU1pDGOKRfNsvnpaP/oSRinAs0SiXrXA\n25dxWfdkz34WSNgEovllkzoLLQKBgQD1+Efv4g3465mnD0angzcmuIazYZIPEXW+\nybIuwGVvWLqTZuFNeHmdx+XXoP62nymoCfAZ2jpclrBE/Itu6TGGm2G9QMAp+5OA\nCu2HbQCS897d2lh0rgfV7IfF3ipi6I0NF+u+4YekOyTtbMkqvpalrWeq14EQ2UFp\nCy/bQrsWzwKBgDiHzJFIHecvxBuUk52+bxEvC4AEjV1VKyFg9sD01muT8AnsHi+c\niXo33lwBz4Bt9xSqbNY6ycAz/ROeU9t51tdbyDD4ntbc07kdtuuJQqQa/wV2hq8g\navoFojCmacO0aGnMCqCRff6wV7WzVhNVR206f/7UA076ZQvMYdab8IvVAoGBAJHC\nyTaRun/5dju25MLeEm/CyChDON/vE9y0//+Oik3awe4Z+IgFTeS/kigfQvKMDY6E\nHSHk3dMChYDMPADE9lFzgQ868OWwLS+iyjIH2WA8XqUQAH1cqE4QdkE+r9WfQ/8v\nXsfmNJCRcAe3ANtwyCt0QEvQm66VYJrUQ07nE6GnAoGBAIjtrvBr8jCNWHqqNA+w\n+sbJ6kRK3TXxgDFUKepg/P4oEkUH+1ItMMmyOGH2DqtsBaFMawpQ6mdVYOgqVGVd\nqN2vQWXkbvzqSMxugpuDt8t9nJq2rAGjWpFNXU6LtVgPAQMVWKrEvlSW3EtIViKX\nVVfpqLQLP4+ckPhveAsmmeK3\n-----END PRIVATE KEY-----\n",
+  "client_email": "visionapi-sa@regal-airway-382606.iam.gserviceaccount.com",
+  "client_id": "108210911372142885807",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/visionapi-sa%40regal-airway-382606.iam.gserviceaccount.com"
+}
