@@ -1,5 +1,4 @@
 
-```markdown
 # Smart Evaluator – Automated Subjective Answer Grading
 
 Smart Evaluator is a Python-based system that automates the evaluation of
@@ -49,7 +48,6 @@ Smart Evaluator addresses this problem by:
 
 ---
 
-## 🗂️ Project Structure
 
 
 ## ⚙️ Setup Instructions
@@ -58,7 +56,7 @@ Smart Evaluator addresses this problem by:
    ```bash
    git clone https://github.com/nibhaady/Smart-Evaluator.git
    cd Smart-Evaluator
-````
+   ```
 
 2. **Create a virtual environment**
 
@@ -126,4 +124,4 @@ The system produces:
 * Add visualization for score analysis
 
 
-```
+
