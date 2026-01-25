@@ -1,70 +1,129 @@
-# Getting Started with Create React App
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+```markdown
+# Smart Evaluator – Automated Subjective Answer Grading
 
-## Available Scripts
+Smart Evaluator is a Python-based system that automates the evaluation of
+**subjective (descriptive) answers** using **Natural Language Processing (NLP)**
+and **Machine Learning techniques**.
 
-In the project directory, you can run:
+The project aims to reduce manual grading effort by comparing student answers
+against reference answers using text similarity metrics and producing
+consistent, data-driven scores.
 
-### `npm start`
+---
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+## 🔍 Project Overview
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+Evaluating subjective answers is time-consuming and often inconsistent.
+Smart Evaluator addresses this problem by:
 
-### `npm test`
+- Extracting text from answers (including OCR-based inputs)
+- Preprocessing and cleaning textual data
+- Converting text into numerical representations
+- Measuring semantic similarity between student and model answers
+- Scoring answers based on similarity and evaluation metrics
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+---
 
-### `npm run build`
+## ✨ Key Features
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+- Automated grading of subjective answers
+- NLP-based text preprocessing
+- Feature extraction using **TF-IDF**
+- Similarity computation using **Cosine Similarity**
+- Evaluation using **Precision and Recall**
+- Modular and extensible Python pipeline
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+---
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+## 🧰 Tech Stack
 
-### `npm run eject`
+- **Programming Language:** Python  
+- **Core Concepts:** NLP, Machine Learning  
+- **Techniques Used:**
+  - Text preprocessing
+  - TF-IDF vectorization
+  - Cosine similarity
+  - Model evaluation using precision and recall
+- **Optional Components:** OCR for text extraction from scanned answers
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+---
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+## 🗂️ Project Structure
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+## ⚙️ Setup Instructions
 
-## Learn More
+1. **Clone the repository**
+   ```bash
+   git clone https://github.com/nibhaady/Smart-Evaluator.git
+   cd Smart-Evaluator
+````
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+2. **Create a virtual environment**
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+   ```bash
+   python -m venv venv
+   source venv/bin/activate   # macOS/Linux
+   venv\Scripts\activate      # Windows
+   ```
 
-### Code Splitting
+3. **Install dependencies**
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+   ```bash
+   pip install -r requirements.txt
+   ```
 
-### Analyzing the Bundle Size
+4. **Run the evaluator**
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+   ```bash
+   python src/evaluator.py
+   ```
 
-### Making a Progressive Web App
+---
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+## 🧠 Methodology
 
-### Advanced Configuration
+1. **Text Extraction**
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+   * Extracts answer text (direct input or OCR-based text)
 
-### Deployment
+2. **Preprocessing**
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+   * Tokenization
+   * Stop-word removal
+   * Text normalization
 
-### `npm run build` fails to minify
+3. **Feature Extraction**
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+   * TF-IDF vectorization of student and reference answers
+
+4. **Similarity Measurement**
+
+   * Cosine similarity to measure semantic closeness
+
+5. **Evaluation**
+
+   * Uses precision and recall to analyze scoring effectiveness
+
+---
+
+## 📊 Output
+
+The system produces:
+
+* Similarity scores between student and reference answers
+* Automated grading results
+* Evaluation metrics for performance analysis
+
+---
+
+## 🚀 Future Improvements
+
+* Improve OCR accuracy for handwritten responses
+* Support larger datasets and batch evaluation
+* Experiment with advanced similarity techniques
+* Add visualization for score analysis
+
+
+```
